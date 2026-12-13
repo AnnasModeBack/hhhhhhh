@@ -1,0 +1,3 @@
+-keep class com.otpautofillpro.app.service.** { *; }
+-keep class com.otpautofillpro.app.keyboard.** { *; }
+-keep class com.otpautofillpro.app.data.** { *; }

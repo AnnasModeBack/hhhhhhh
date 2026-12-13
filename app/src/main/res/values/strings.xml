@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">OTPAutoFillPro</string>
+    <string name="accessibility_service_label">OTPAutoFillPro (WhatsApp &amp; WA Bisnis)</string>
+    <string name="accessibility_service_description">Membaca nomor login WhatsApp / WA Bisnis, opsi SMS, notifikasi, dan mengisi OTP otomatis ke kolom input aktif.</string>
+    <string name="notification_listener_label">OTPAutoFillPro Notifikasi OTP</string>
+    <string name="keyboard_service_label">OTPAutoFillPro Keyboard</string>
+</resources>
